@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-navy: #284b63;
+  --color-teal: #3c6e71;
+  --color-charcoal: #353535;
+  --color-grey: #d9d9d9;
+  --color-white: #ffffff;
+  --color-tint: #f4f7f8;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-serif: var(--font-source-serif), Georgia, serif;
+}
+
+@layer base {
+  :root { color-scheme: light; }
+  body { @apply bg-white font-sans text-charcoal; }
+  h1, h2, h3 { @apply font-serif; }
+  a:focus-visible, summary:focus-visible { @apply outline-2 outline-offset-4 outline-teal; }
+  summary::-webkit-details-marker { display: none; }
+}
+
+@layer components {
+  .enquiry-button { @apply inline-flex w-fit rounded-full bg-navy px-5 py-2.5 text-sm font-semibold text-white hover:bg-teal; }
+}
